@@ -1,3 +1,10 @@
 Wiki de la práctica de WEB SCRAPING
 
+Contiene la siguiente información:
+
+- Integrantes del proyecto
+- Diseño del dataset
+- Estructura final del dataset
+- Licencia
+- Observaciones
 
