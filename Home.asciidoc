@@ -1,5 +1,7 @@
 Wiki de la práctica de WEB SCRAPING
 
+El proyecto tiene como objetivo crear un dataset para relacionar datos estadísticos, judiciales y relacionados con el juego (apuestas deportivas, loterías, etc).
+
 Contiene la siguiente información:
 
 - Integrantes del proyecto
