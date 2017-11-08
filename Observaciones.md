@@ -1,1 +1,7 @@
-...
+Algunos conclusiones del proyecto son:
+
+- Para las distintas fuentes consultadas existían varias alternativas de extracción (excepto API Twitter), y se han usado distintos lenguajes. También se valoró el uso de Scrapy (Python).
+
+- Se realizaron múltiples extracciones, y algunas no se han incluido finalmente en el dataset de estudio. Esto se debe fundamentalmente a los problemas para coordinar el trabajo entre tres personas, uno de los cuales reside en otra zona horaria.
+
+- Los datos extraídos que no se han incluido podrían servir para otros análisis y se han incluido en la carpeta de datos con ese fin.
