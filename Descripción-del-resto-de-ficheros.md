@@ -1,13 +1,13 @@
 documentacion.pdf: documentación técnica de los scripts
 
-# [Carpeta /src](https://github.com/jestebango/uoc/tree/master/data)
+# [Carpeta /src](https://github.com/jestebango/uoc/tree/master/src)
 
 * extractDGOJ.py:					extrae operadores con licencia
 * scrapCamaras.py: 				        extrae delegaciones
 * scrapWiki.R:						extrae datos censales
 * TwitterEmpresasJuego.R	                        extrae las variables de Twitter
 
-# Carpeta /data
+# [Carpeta /data](https://github.com/jestebango/uoc/tree/master/data)
 
 * 10codcomun.xls:			        extraído del INE, para consultar códigos de municipios y su equivalencia
 * operadoresDGOJ.csv:		                datos de operadores, licencias y dominios (si los tiene)
@@ -17,11 +17,10 @@ documentacion.pdf: documentación técnica de los scripts
 * usodetwitter_filtrado.csv:	                dataset con el listado reducido de variables extraído del API
 * operadoresDGOJTwitter.csv:	                dataset final de estudio
 
-# Carpeta /otros
+# [Carpeta /otros](https://github.com/jestebango/uoc/tree/master/otros)
 
 Contiene ficheros complementarios, así como recursos usados para la práctica
 
-# Carpeta /img
+# [Carpeta /img](https://github.com/jestebango/uoc/tree/master/img)
 
 Contiene las visualizaciones realizadas sobre el dataset de estudio
-
