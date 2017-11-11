@@ -23,6 +23,6 @@ Contiene ficheros complementarios, así como recursos usados para la práctica
 
 Contiene las visualizaciones realizadas sobre el dataset de estudio
 
-# [Documentacion]
+# [Documentacion](https://github.com/jestebango/uoc/blob/master/documentacion.pdf)
 
 Contiene documentación técnica del proyecto, scripts y dataset
