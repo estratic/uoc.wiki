@@ -1,3 +1,4 @@
 * Maria Sonia Rodriguez Cepedano (username: [srodriguezcp](https://github.com/srodriguezcep){:target="_blank"})
+<p>This is <a href="http://example.com" target="_blank">a link</a> that opens in a new window.</p>
 * Carlos Eugenio Jiménez Gómez (username: https://github.com/estratic[estratic])
 * José Luis Esteban González (username: https://github.com/jestebango[jestebango])
