@@ -1,1 +1,1 @@
-[Acceso al informe del proyecto](https://github.com/jestebango/uoc/blob/master/documentacion.pdf)
+[Acceso al informe del proyecto](https://github.com/jestebango/uoc/blob/master/documentacion.pdf){:target="_blank"}
