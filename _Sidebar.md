@@ -3,7 +3,7 @@
 [Descripción de ficheros](https://github.com/jestebango/uoc/wiki/Descripción-de-ficheros)<br>
 [Respuestas a las preguntas](https://github.com/jestebango/uoc/wiki/Respuestas-a-las-Preguntas)<br>
 [Carpeta código Python o R](https://github.com/jestebango/uoc/wiki/Carpeta-código-Python-o-R)<br>
-[Fichero CSV con los datos](https://github.com/jestebango/uoc/blob/master/data/operadoresDGOJTwitter.csv)<br>
+[Fichero CSV con los datos](https://github.com/jestebango/uoc/wiki/Fichero_CSV_con_los_datos)<br>
 [Diseño del dataset](https://github.com/jestebango/uoc/wiki/Diseño-del-dataset)<br>
 [Estructura final del dataset](https://github.com/jestebango/uoc/wiki/Estructura-final-del-dataset)<br>
 [Licencia del dataset](https://github.com/jestebango/uoc/wiki/Licencia-del-Dataset)<br>
