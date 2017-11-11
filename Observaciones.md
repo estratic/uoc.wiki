@@ -1,4 +1,4 @@
-Algunos conclusiones del proyecto son:
+Algunos aspectos a reseñar sobre el desarrollo del proyecto son:
 
 - Para las distintas fuentes consultadas existían varias alternativas de extracción (excepto API Twitter), y se han usado distintos lenguajes. También se valoró el uso de Scrapy (Python).
 
