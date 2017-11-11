@@ -12,5 +12,5 @@ Contiene la siguiente información:
 - https://github.com/jestebango/uoc/wiki/Licencia-del-Dataset[Licencia del dataset]
 - https://github.com/jestebango/uoc/wiki/Descripción-de-ficheros[Descripción de ficheros]
 - https://github.com/jestebango/uoc/wiki/Respuestas-a-las-Preguntas[Respuestas a las preguntas]
--https://github.com/jestebango/uoc/wiki/Carpeta-con-código-Python-o-R[Carpeta con código Python o R]
+ -https://github.com/jestebango/uoc/wiki/Carpeta-con-código-Python-o-R[Carpeta con código Python o R]
 
