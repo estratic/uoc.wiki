@@ -1,5 +1,3 @@
-documentacion.pdf: documentación técnica de los scripts
-
 # [Carpeta /src](https://github.com/jestebango/uoc/tree/master/src)
 
 * extractDGOJ.py:					extrae operadores con licencia
@@ -24,3 +22,7 @@ Contiene ficheros complementarios, así como recursos usados para la práctica
 # [Carpeta /img](https://github.com/jestebango/uoc/tree/master/img)
 
 Contiene las visualizaciones realizadas sobre el dataset de estudio
+
+# [Documentacion]
+
+Contiene documentación técnica del proyecto, scripts y dataset
