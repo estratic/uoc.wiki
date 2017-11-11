@@ -5,5 +5,5 @@
 [Diseño del dataset](https://github.com/jestebango/uoc/wiki/Diseño-del-dataset)<br>
 [Estructura final del dataset](https://github.com/jestebango/uoc/wiki/Estructura-final-del-dataset)<br>
 [Licencia del dataset](https://github.com/jestebango/uoc/wiki/Licencia-del-Dataset)<br>
-[Descripción del resto de ficheros](https://github.com/jestebango/uoc/wiki/Descripción-del-resto-de-ficheros)<br>
+[Descripción de ficheros](https://github.com/jestebango/uoc/wiki/Descripción-del-resto-de-ficheros)<br>
 [Respuestas a las preguntas](https://github.com/jestebango/uoc/wiki/Respuestas-a-las-Preguntas)<br>
