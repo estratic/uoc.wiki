@@ -4,9 +4,8 @@ El proyecto tiene como objetivo crear un dataset para relacionar las apariciones
 
 Contiene la siguiente información:
 
-- Integrantes del proyecto
+[- Integrantes del proyecto](https://github.com/jestebango/uoc/wiki/Integrantes-del-proyecto)
 - Diseño del dataset
 - Estructura final del dataset
 - Licencia
 - Observaciones
-
