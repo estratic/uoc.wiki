@@ -3,21 +3,19 @@ documentacion.pdf: documentación técnica de los scripts
 # Carpeta /src
 
 * extractDGOJ.py:					extrae operadores con licencia
-* scrapCamaras.py: 				extrae delegaciones
+* scrapCamaras.py: 				        extrae delegaciones
 * scrapWiki.R:						extrae datos censales
-* scrapEcon.R:						extrae datos económicos
-* TwitterEmpresasJuego.R	extrae las variables de Twitter
+* TwitterEmpresasJuego.R	                        extrae las variables de Twitter
 
 # Carpeta /data
 
 * 10codcomun.xls:			        extraído del INE, para consultar códigos de municipios y su equivalencia
-* operadoresDGOJ.csv:		      datos de operadores, licencias y dominios (si los tiene)
+* operadoresDGOJ.csv:		                datos de operadores, licencias y dominios (si los tiene)
 * ficheroURL.csv:			        datos de las URLs para extraer datos de cada delegación
-* ficheroSedes.csv:			      datos de las delegaciones/franquicias de cada empresa con licencia
-* datosprovincias.csv:	      datos socioeconómicos de provincias de España
-* facturacion.csv:			      datos económicos extraídos de un ránking económico
-* usodetwitter_filtrado.csv:	dataset con el listado reducido de variables extraído del API
-* operadoresDGOJTwitter.csv:	dataset final de estudio
+* ficheroSedes.csv:			        datos de las delegaciones/franquicias de cada empresa con licencia
+* datosprovincias.csv:	                        datos socioeconómicos de provincias de España
+* usodetwitter_filtrado.csv:	                dataset con el listado reducido de variables extraído del API
+* operadoresDGOJTwitter.csv:	                dataset final de estudio
 
 # Carpeta /otros
 
