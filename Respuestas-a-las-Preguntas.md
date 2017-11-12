@@ -1,1 +1,1 @@
-[Respuestas a las Preguntas](https://github.com/jestebango/uoc/blob/master/documentacion.pdf)
+[Respuestas a las Preguntas](https://github.com/jestebango/uoc/blob/master/Practica%201.%20Tipologia%20de%20datos.pdf)
