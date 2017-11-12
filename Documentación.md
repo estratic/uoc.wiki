@@ -428,24 +428,24 @@ La licencia considederada es Released Under CC BY-NC-SA 4.0 License.
 
 Detallamos el motivo por el cual ha sido elegido esta licencia para ello debemos tener en cuenta un pequeño análisis de las licencias indicadas que luego nos servirá como base a la elección del tipo de licencia.	Hay que tener en cuenta que todas las licencias CC( Creative Commons) permiten derechos de autor sin restricciones pero no puede existir ningún tipo de intencionalidad comercial ni realización de modificaciones.
 
-	•	BY permite la utilización de la información tanto para copiar, transmitir, utilizar tanto de manera visual como origen de nuevos trabajos solamente si se da constancia del autor de la información.
-	•	SA Permite que sea origen de nuevos trabajos, pero estos deben tener la misma licencia que el trabajo original.
-	•	NC Permite copiar, transmitir, utilizar y realizar trabajos que deriven de este, pero con una finalidad no comercial.
-	•	ND Permite copiar, transmitir y utilizar, pero no realizar trabajos que deriven de este.
+* BY permite la utilización de la información tanto para copiar, transmitir, utilizar tanto de manera visual como origen de nuevos trabajos solamente si se da constancia del autor de la información.
+* SA Permite que sea origen de nuevos trabajos, pero estos deben tener la misma licencia que el trabajo original.
+* NC Permite copiar, transmitir, utilizar y realizar trabajos que deriven de este, pero con una finalidad no comercial.
+* ND Permite copiar, transmitir y utilizar, pero no realizar trabajos que deriven de este.
 
-4.0 Corresponde a la última versión de CC, estas son utilizadas en gran medida por las jurisdicciones. 	Teniendo en cuenta las licencias de cada una de las páginas web que hemos accedido se considera como las más apropiada la licencia Released Under CC BY-NC-SA	 4.0 License.
+4.0 Corresponde a la última versión de CC, estas son utilizadas en gran medida por las jurisdicciones. 	Teniendo en cuenta las licencias de cada una de las páginas web que hemos accedido se considera como las más apropiada la licencia Released Under CC BY-NC-SA 4.0 License.
 
 En la página de la Dirección General de Ordenación del Juego se establece que las condiciones para la reutilización de la información que ofrece deben ser la siguiente:
 
-	1.	No se debe modificar el sentido de la información
-	2.		Debe citarse la fuente de los documentos objetos de la reutilización.
-	3.		Se debe indicar la fecha en la que se han actualizado por última vez los datos.
-	4.		No se debe de ninguna manera indicar que la Dirección General de la Ordenación del Juego tiene algo que ver como beneficio propio la reutilización de la información.
-	5.		Hay que indicar en todo momento las condiciones de reutilización de los datos.
-	
-	En el caso de Twitter no ha existido restricción, ya que las cuentas no están protegidas y la actividad de los usuarios en este sentido es pública. Pero debemos tener en cuenta que la información extraída por esta página no debe tener ningún fin abusivo, de engaño o incluso que causa un mal físico o moral a ninguna persona.
+1. No se debe modificar el sentido de la información
+2. Debe citarse la fuente de los documentos objetos de la reutilización.
+4. No se debe de ninguna manera indicar que la Dirección General de la Ordenación del Juego tiene algo que ver como beneficio propio la reutilización de la información.
+5. Hay que indicar en todo momento las condiciones de reutilización de los datos.
+
+En el caso de Twitter no ha existido restricción, ya que las cuentas no están protegidas y la actividad de los usuarios en este sentido es pública. Pero debemos tener en cuenta que la información extraída por esta página no debe tener ningún fin abusivo, de engaño o incluso que causa un mal físico o moral a ninguna persona.
 
 # ANEXO: Scripts
+
 ```R
 ----------------------
 TwitterEmpresasJuego.R
