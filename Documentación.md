@@ -306,12 +306,6 @@ Finalmente, con los datos anteriores se realiza una extracción de cada URL con 
 | Enlace | Link a los datos finales, de donde extraer las direcciones| `http://mercurio.camaras.org/censo/cgi-bin/ficha.php?id=1k77...-` |
 | Localidad | Localidad recuperada de las listas de resultados| AV ALQUERIA MORET 00019 , 46210 PICANYA - VALENCIA| 
 
-
-
-
-
-
-
 En la siguiente captura se puede comprender mejor la estrategia de extracción usada:
 
  Ilustración 16: Dos niveles de extracción en el mismo servidor
@@ -362,32 +356,14 @@ De esta API se extrayeron las siguientes variables:
 
 Sobre la lista anterior se realizó la selección de variables final, con las variables:
 
-
-
-
-VARIABLE
-CARACTERÍSTICA
-EJEMPLO
-Usuario Twitter
-El usuario @...
-CodereApuestas
-statusesCount
-Actividad del usuario, incluyendo retweets
-14213
-FollowersCount
-Seguidores del usuario
-22267
-
-friendsCount
-Usuarios a los que sigue
-0
-Created
-Fecha de creación del usuario
-2012-11-19 13:00:41
-ListedCount
-Listas públicas del que el usuario es parte
-69
-
+| Variable | Característica  | ejemplo |
+| :---------- | :----------  | :---------- | 
+| Usuario Twitter | El usuario @...  | CodereApuestas | 
+| statusesCount | Actividad del usuario, incluyendo retweets  | 14213 | 
+| FollowersCount | Seguidores del usuario  | 22267 |
+| friendsCount | Usuarios a los que sigue  | 0 | 
+| Created | Fecha de creación del usuario  | 2012-11-19 13:00:41 |
+| ListedCount | Listas públicas del que el usuario es parte  | 69 |
 
 
 A continuación se muestra una captura con algunas de las entradas:
@@ -395,61 +371,34 @@ A continuación se muestra una captura con algunas de las entradas:
  Ilustración 19: usodetwitter_filtrado.CSV
 
 
-
-
-
 Además, de la información de redes sociales se realizaron distintas extracciones para posibles relaciones en futuros análisis del dataset, aunque no se incluyeron en el dataset final. Se adjuntan también en el anexo y son scripts en R que extraen datos sociales de las empresas (se quería relacionar ubicaciones con censo poblacional de las distintas provincias, así como resultados obtenidos en un periodo concreto).
 
-5.2 Dataset final
+## 5.2 Dataset final
 
 El número de variables que compone el dataset final es de 9, con un total de 53 observaciones (empresas).
 
 La tabla de variables es la siguiente:
 
-
-VARIABLE
-CARACTERÍSTICA
-EJEMPLO
-Nombre
-Nombre de la empresa (puede tener múltiples delegaciones / franquicias) con las que comparte las licencias
-Codere Online, SAU
-
-Licencias
-Licencias singulares obtenidas para cada tipología. Puede estar vacío (‘Sin licencia vigente’), lo que indica que está extinguida
-Ruleta, Black Jack,...
-
-Dominios
-Sitios web donde opera la empresa ofreciendo el servicio para el que tiene licencia. Puede no tener ningún dominio o varios (0,n)
-Www.codere.es,...
-Usuario Twitter
-El usuario @...
-CodereApuestas
-statusesCount
-Actividad del usuario, incluyendo retweets
-14213
-FollowersCount
-Seguidores del usuario
-22267
-
-friendsCount
-Usuarios a los que sigue
-0
-Created
-Fecha de creación del usuario
-2012-11-19 13:00:41
-ListedCount
-Listas públicas del que el usuario es parte
-69
-
+| Variable | Característica  | ejemplo |
+| :---------- | :----------  | :---------- | 
+| Nombre | Nombre de la empresa (puede tener múltiples delegaciones / franquicias) con las que comparte las licencias  | Codere Online, SAU  |
+| Licencias | Licencias singulares obtenidas para cada tipología. Puede estar vacío (‘Sin licencia vigente’), lo que indica que está extinguida  | Ruleta, Black Jack,... |
+| Dominios | Sitios web donde opera la empresa ofreciendo el servicio para el que tiene licencia. Puede no tener ningún dominio o varios (0,n)  | 'www.codere.es',... | 
+| Usuario Twitter | El usuario @...  | CodereApuestas | 
+| statusesCount | Actividad del usuario, incluyendo retweets  | 14213 | 
+| FollowersCount | Seguidores del usuario  | 22267 |
+| friendsCount | Usuarios a los que sigue  | 0 | 
+| Created | Fecha de creación del usuario  | 2012-11-19 13:00:41 |
+| ListedCount | Listas públicas del que el usuario es parte  | 69 |
 También se muestra una captura con el dataset unificado:
 
  Ilustración 20: operadoresDGOJTwitter.CSV
 
-5.3 Entregables (disponibles en Github)
+## 5.3 Entregables (disponibles en Github)
 
 Respecto a los entregables se adjuntan los siguientes como anexo, y están disponibles en el repositorio:
 
-SCRIPTS
+**SCRIPTS**
 
 extractDGOJ.py:			extrae operadores con licencia
 scrapCamaras.py: 			extrae delegaciones
@@ -458,7 +407,7 @@ twitterEmpresasJuego.R:	extracción de datos de Twitter
 
 A estos procesos hay que añadir procesos manuales de búsqueda de usuarios de Twitter, así como para la unificación final.
 
-DATASET
+**DATASET**
 
 10codcomun.xls:			extraído del INE, para consultar códigos de municipios y su 								equivalencia
 operadoresDGOJ.csv:		datos de operadores, licencias y dominios (si los tiene)
@@ -473,13 +422,11 @@ Habría que tener en cuenta que hay ‘missing values’ en el dataset y habría
 
 En cambio, en otros análisis que usarán los datos obtenidos de Twitter se decidiría descartar las observaciones que no disponen en usuario Twitter, con lo que se reduce la población de estudio a 38 empresas, a las que habría que eliminar las correspondientes delegaciones si se deciden usar.
 
-
-
 # 6. Licencia
 
-	La licencia considederada es Released Under CC BY-NC-SA 4.0 License.
+La licencia considederada es Released Under CC BY-NC-SA 4.0 License.
 
-	Detallamos el motivo por el cual ha sido elegido esta licencia para ello debemos tener en cuenta un pequeño análisis de las licencias indicadas que luego nos servirá como base a la elección del tipo de licencia.	Hay que tener en cuenta que todas las licencias CC( Creative Commons) permiten derechos de autor sin restricciones pero no puede existir ningún tipo de intencionalidad comercial ni realización de modificaciones.
+Detallamos el motivo por el cual ha sido elegido esta licencia para ello debemos tener en cuenta un pequeño análisis de las licencias indicadas que luego nos servirá como base a la elección del tipo de licencia.	Hay que tener en cuenta que todas las licencias CC( Creative Commons) permiten derechos de autor sin restricciones pero no puede existir ningún tipo de intencionalidad comercial ni realización de modificaciones.
 
 	•	BY permite la utilización de la información tanto para copiar, transmitir, utilizar tanto de manera visual como origen de nuevos trabajos solamente si se da constancia del autor de la información.
 	•	SA Permite que sea origen de nuevos trabajos, pero estos deben tener la misma licencia que el trabajo original.
