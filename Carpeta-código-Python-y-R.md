@@ -164,34 +164,8 @@ df.to_csv('F:\\operadoresDGOJ.csv',index=False, encoding='utf-8')
 #for valores in zip(datURL.keys(),datURL.values()):
 #    print(valores)
 ```
-En el caso de la exploración de Twitter se aprovecha la potencia de las funciones ya existentes en las librerías.:
 
-* library(twitteR)
-* library(ROAuth)
-
-Las variables o atributos extraidos con twitter han sido 17:
-
-* description, describe el usuario
-* statusesCount, recoge la actividad del usuario, incluyendo retweets
-* followersCount, recoge el número de seguidores del usuario
-* favoritesCount, recoge los tweets o retweets que han sido marcados como favoritos por el usuario 
-* friendsCount, recoge el número de usuarios a los que sigue este usuario
-* url, incorpora la dirección web que ha incluido el usuario
-* name, recoge el nombre del usuario en su cuenta
-* created, indica en que fecha fue creado el usuario
-* protected, indica si los tweets e información de la cuenta está o no protegida
-* verified, indica si el usuario ha verificado la cuenta
-* screenName, indica el nombre o alias del usuario
-* location, aparece recogido si existe una localización específica de usuario           
-* lang, indica el idioma autoidentificado por el usuario
-* id, es el número de identificación único del usuario para twitter
-* listedcount, indica el número de listas públicas del que el usuario es parte
-* followRequestSent, si se ha enviado solicitud de amistad
-* profileImageUrl, sitio donde se encuentra la imagen del perfil del usuario
-
-Asimismo se crea la variable UsuarioTwitter, variable-conexión propia que vincula al usuario con otras tablas de este proyecto, en función de su perfil en twitter. Coincide con la variable name dada por twitter.
-
-El código que ha servido para la extracción es el siguiente:
+El código que ha servido para la extracción en Twitter es el siguiente:
 ```R
 ## Twitter API  (Juego-DataScience, para la práctica)
 #Sitio de la API https://apps.twitter.com/app/14410452/show (con login twitter)
@@ -199,6 +173,26 @@ El código que ha servido para la extracción es el siguiente:
 #Carga de librerías
 library(twitteR)
 library(ROAuth)
+
+#Las variables o atributos extraidos con twitter han sido 17:
+
+#* description, describe el usuario
+#* statusesCount, recoge la actividad del usuario, incluyendo retweets
+#* followersCount, recoge el número de seguidores del usuario
+#* favoritesCount, recoge los tweets o retweets que han sido marcados como favoritos por el usuario 
+#* friendsCount, recoge el número de usuarios a los que sigue este usuario
+#* url, incorpora la dirección web que ha incluido el usuario
+#* name, recoge el nombre del usuario en su cuenta
+#* created, indica en que fecha fue creado el usuario
+#* protected, indica si los tweets e información de la cuenta está o no protegida
+#* verified, indica si el usuario ha verificado la cuenta
+#* screenName, indica el nombre o alias del usuario
+#* location, aparece recogido si existe una localización específica de usuario           
+#* lang, indica el idioma autoidentificado por el usuario
+#* id, es el número de identificación único del usuario para twitter
+#* listedcount, indica el número de listas públicas del que el usuario es parte
+#* followRequestSent, si se ha enviado solicitud de amistad
+#* profileImageUrl, sitio donde se encuentra la imagen del perfil del usuario
 
 #Credenciales 
 clave_API <- "hashclaveAPI" # From dev.twitter.com
