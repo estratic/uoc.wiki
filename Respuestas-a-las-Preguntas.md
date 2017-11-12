@@ -20,6 +20,7 @@ Componentes del grupo:
 [7. Inspiración. ¿Por qué es interesante este conjunto de datos? ¿Qué preguntas le gustaría responder a la comunidad?](#7-inspiración-por-qué-es-interesante-este-conjunto-de-datos-qué-preguntas-le-gustar%C3%ADa-responder-a-la-comunidad)<br>
 [8. Licencia seleccionada](#8-licencia-seleccionada)<br>
 [9. Código](#9-código)<br>
+[10. Dataset en formato CSV](#10dataset-dataset-en-formato-csv)<br>
 Documento de respuestas a las preguntas también disponible en pdf en [este link](https://github.com/jestebango/uoc/blob/master/Practica%201.%20Tipologia%20de%20datos.pdf)
 
 		 
