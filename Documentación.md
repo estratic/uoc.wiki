@@ -45,11 +45,11 @@ A partir de las conclusiones generales de este estudio, se puede deducir que, si
 
 La manifestación de este crecimiento económico se puede comprobar si se consultan los datos publicados en el propio organismo de Ordenación del Juego, en su última publicación de datos de juego online del segundo trimestre de 2017 (referencia [2]). En este informe se puede ver el crecimiento depósitos y retiradas por meses y hasta el año 2012. A efectos de comparación, se muestra en la siguiente tabla las fechas límite del informe:
 
-| (€) | Junio 2012  | Junio 2017 |
+| Operación | Junio 2012  | Junio 2017 |
 | :---------- | :----------  | :---------- | 
-| Depósitos | 29.002.347  | 113.280.810,12  |
-| Retiradas | 17.406.487  | 82.587.027,39 |
-| Diferencia | 11.595.860  | 30.693.782,73 | 
+| Depósitos | 29.002.347  (€)| 113.280.810,12 (€)|
+| Retiradas | 17.406.487  (€)| 82.587.027,39 (€)|
+| Diferencia | 11.595.860  (€)| 30.693.782,73 (€)| 
 
 
 
