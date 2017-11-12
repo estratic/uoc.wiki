@@ -11,16 +11,16 @@ Documento de respuestas a las preguntas también disponible en pdf en [este link
 
 		 
  
-# 1.	 Título del Dataset
+## 1.	 Título del Dataset
 
 El juego de azar no depende de la suerte a nivel económico y social.
 
-# 2. Subtítulo y descripción	
-## 2.1 Subtítulo del Dataset
+## 2. Subtítulo y descripción	
+### 2.1 Subtítulo del Dataset
 
 Los participantes no necesitan ni habilidad ni inteligencia. El ganar o el perder depende exclusivamente de la suerte.
 
-## 2.2 Descripción ágil del conjunto de datos por el subtítulo 
+### 2.2 Descripción ágil del conjunto de datos por el subtítulo 
 
 En la última década ha resurgido la creación en España de empresas cuya actividad más destacadas es el juego en todas sus modalidades: apuestas deportivas, loterías, etc. Algunos de estos formatos tienen una gran acogida a nivel social. 
 Por este motivo surgió, dependiendo de la Secretaria de Estado de Hacienda, la dirección General de Ordenación del juego. La cual se hace eco de un juego responsable entre la población. A este mismo organismo se le encargó un estudio para analizar los factores de riesgo en los trastornos derivados del juego donde la manifestación más clara son las adicciones.
@@ -45,17 +45,17 @@ El aumento del negocio online se centra principalmente en la rapidez con que un 
 
 Pero, asimismo, no se debe perder de vista el potencial mercado que se abre a las empresas de juego a través de los nuevos canales electrónicos, y el alcance a un mayor grupo de personas a través de las redes sociales. La Sociedad de la Información trae consigo un abanico de posibilidades para las empresas de juego que, desde el márketing, hasta nuevos modelos de negocio, tiene un potencial impacto en un mayor número de personas.
 
-# 3.	Imagen que identifica dataset visualmente. 
+## 3.	Imagen que identifica dataset visualmente. 
 
 ![Imagen que identifica este dataset](https://github.com/jestebango/uoc/blob/master/img/ImagenFinalJuego.png)
 
  
-# 4.	Contexto. ¿Cuál es la materia del conjunto de datos?
+## 4.	Contexto. ¿Cuál es la materia del conjunto de datos?
 
 La materia de este conjunto no es otro que las empresas de juego de azar, con/sin actividad en el negocio on-line, cada vez es mayor su presencia y actividad en las redes sociales como Twitter. Las empresas orientan su actividad a un público objetivo específico. En este caso, las empresas de juego en España tienen, cada vez más, un terreno abonado en las redes sociales, dado que es allí donde su potencial público objetivo se encuentra también hoy día. Ello es más relevante, si cabe, dado que, con la globalización y el uso de internet, el juego online es una creciente fuente de ingresos de estas empresas, con un volumen sumamente importante. Es por ello, por lo que hemos considerado fundamental explorar la actividad de estas empresas en las redes sociales y más concretamente en Twitter.
 
-# 5.	Contenido
-## 5.1 ¿Qué campos incluye?
+## 5.	Contenido
+### 5.1 ¿Qué campos incluye?
  La tabla de campos de las variables es la siguiente:
 
 | Variable | Característica  | ejemplo |
@@ -78,7 +78,7 @@ Los campos que se incluye en el dataset son:
 - Statusses Count. Actividad del usuario, incluyendo retweets
 - Followers Count. Seguidores del usuario
 
-## 5.2 ¿Cuál es el periodo de tiempo de lo tiempo de los datos y cómo se ha recogido?
+### 5.2 ¿Cuál es el periodo de tiempo de lo tiempo de los datos y cómo se ha recogido?
 
 Las variables Nombre, Licencias y Dominios sale directamente de la Dirección General de Ordenación del Juego (DGOJ). Esta institución es un órgano de la Secretaria de Estado de Hacienda que regula, licencia, vigila, controla e incluso puede llegar a multar todo lo relacionado con el juego de azar, independientemente de la plataforma en la cual se desarrolle. La temporalidad para estos datos corresponde al cierre del año (2016). 
 
@@ -91,13 +91,13 @@ Para la extracción de los datos, se comienza por el scraping de la Dirección G
 
 A partir de este grupo de empresas extraemos la información de Twitter anteriormente especificada. Para la recogida de los datos hemos creado en primer lugar una API (Juego) a través del sitio para desarrolladores de Twitter, como instrumento a utilizar en la exploración y extracción dentro de Twitter.
 		
-# 6.	 Agradecimientos
+## 6. Agradecimientos
 
 Respecto del scraping de la web, el propietario original de los datos es la Dirección General de Ordenación del juego (esta cita tiene un carácter obligatorio por las condiciones generales de uso de la propia página) que recordemos que depende del Ministerio de Hacienda y teniendo en cuenta la extracción realizada que se ha llevado a cabo a través de Twitter, todas las cuentas son abiertas, y no tienen restricciones a la recopilación de esta información, es decir, es público, en el caso de la extracción de Twitter no existe propietario de los datos. No obstante, el hecho de analizar las empresas, nos lleva a agradecer desde aquí, indirectamente, a dichas empresas la posibilidad de examinar su usuario y actividad en Twitter.
 
 Hay investigaciones realizadas anteriormente que dependen de la Federación Española de jugadores de Azar Rehabilitados Fejar.org/ludopatía/ que sumamos a nuestro agradecimiento.
 
-# 7.	Inspiración. ¿Por qué es interesante este conjunto de datos? ¿Qué preguntas le gustaría responder a la comunidad?
+## 7. Inspiración. ¿Por qué es interesante este conjunto de datos? ¿Qué preguntas le gustaría responder a la comunidad?
 
 Este conjunto de dato es interesante ya que debido a la inclusión del negocio de azar de forma digital, se producen unos incrementos considerables en el número de ludópatas, debido principalmente a la facilidad de acceso a este tipo de juego y a la obtención inmediata del premio, aunque la cuantía es aún muy inferior a la de otros juegos de azar desde otras plataformas tradicionales. Recordemos que, para el jugador con trastornos ludópatas, el premio no tiene tanta importancia como el propio hecho de jugar. 
 
@@ -112,9 +112,9 @@ Algunas de las preguntas que le resultaría interesante a la comunidad podría s
 
 Aunque estas preguntas resulten difíciles de responder, no olvidemos que la transformación digital de las empresas permite tener disponible multitud de datos tanto de tipo estructurados como no estructurados, por tanto, el estudio de patrones de comportamiento de los usuarios es viable y obtener respuestas de forma analítica que nos de conocimiento es posible.
 
-# 8.	 Licencia seleccionada.
+## 8. Licencia seleccionada
 
-La licencia considerada es Released  Under CC  BY-NC-SA	  4.0	  License.
+La licencia considerada es CC BY-NC-SA 4.0 License.
 
 Detallamos a continuación el motivo por el cual ha sido elegido esta licencia. Para ello debemos tener en cuenta un pequeño análisis de las licencias indicadas que luego nos servirá como base a la elección del tipo de licencia.
 
@@ -139,9 +139,9 @@ En la página de la Dirección General de Ordenación del Juego se establece que
 4. No se debe de ninguna manera indicar que la Dirección General de la Ordenación del Juego tiene algo que ver como beneficio propio la reutilización de la información.
 5. Hay que indicar en todo momento las condiciones de reutilización de los datos.
 	
-	En el caso de Twitter no ha existido restricción, ya que las cuentas no están protegidas y la actividad de los usuarios en este sentido es pública. Pero debemos tener en cuenta que la información extraída por esta página no debe tener ningún fin abusivo, de engaño o incluso que causa un mal físico o moral a ninguna persona.
+En el caso de Twitter no ha existido restricción, ya que las cuentas no están protegidas y la actividad de los usuarios en este sentido es pública. Pero debemos tener en cuenta que la información extraída por esta página no debe tener ningún fin abusivo, de engaño o incluso que causa un mal físico o moral a ninguna persona.
 
-# 9.	 Código. 
+## 9.	 Código. 
 
 Los códigos con los que se ha generado el dataset se han elaborado en lenguaje Python y R.
 
@@ -361,7 +361,7 @@ De todas estas variables, a los propósitos de este proyecto específico, hacemo
 * listedcount, indica el número de listas públicas de otros usuarios que han incluido a este usuario como parte de ella
 * UsuarioTwitter, variable-conexión propia que vincula al usuario con otras tablas de este proyecto, en función de su perfil en twitter.
 
-# 10.	Dataset: Dataset en formato CSV
+## 10.	Dataset: Dataset en formato CSV
 Puede accederse al dataset en formato CSV en el siguiente link: [operadoresDGOJTwitter.csv](https://github.com/jestebango/uoc/blob/master/data/operadoresDGOJTwitter.csv)
 
 <a name="footnote1">1</a>: Nota: en este documento se recogen las respuestas a todas las preguntas y puntos de la práctica. Sin embargo, en puntos como el último (10), es necesario acceder físicamente a los ficheros. Asimismo, para apreciar otros detalles, es necesario hacer una ampliación sobre el fichero original. Es necesario, asimismo, tener en cuenta las incidencias y problemáticas con las que el equipo se ha encontrado a lo largo del desarrollo de la práctica. Por ello, para el acceso a toda la documentación, nos remitimos en su defecto a los diferentes componentes (archivos, imágenes, código, etc.) incorporados en el sitio del equipo en Github del que se proporciona [este link](https://github.com/jestebango/uoc) y, asimismo, sugerimos leer el informe donde se documenta de forma sistematizada el proyecto, incluyendo aspectos de especial interés sobre el desarrollo del mismo. Se puede acceder a él desde este [link de acceso al informe del proyecto](https://github.com/jestebango/uoc/blob/master/documentacion.pdf).
