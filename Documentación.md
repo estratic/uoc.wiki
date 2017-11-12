@@ -269,47 +269,26 @@ No obstante, hay que mencionar algunos aspectos de los resultados obtenidos en e
 
 El primer dataset parcial de los ‘operadoresDGOJ.csv’ tiene las siguientes variables:
 
-VARIABLE
-CARACTERÍSTICA
-EJEMPLO
-Nombre
-Nombre de la empresa (puede tener múltiples delegaciones / franquicias) con las que comparte las licencias
-Bluesblock, SA
-
-Licencias
-Licencias singulares obtenidas para cada tipología. Puede estar vacío (‘Sin licencia vigente’), lo que indica que está extinguida
-Concursos  
-
-Dominios
-Sitios web donde opera la empresa ofreciendo el servicio para el que tiene licencia. Puede no tener ningún dominio o varios (0,n)
-www.bluesblock.es
-
+| VARIABLE | CARACTERÍSTICA  | EJEMPLO |
+| :---------- | :----------  | :---------- | 
+| Nombre | Nombre de la empresa (puede tener múltiples delegaciones / franquicias) con las que comparte las licencias| Bluesblock, SA|
+| Licencias | Licencias singulares obtenidas para cada tipología. Puede estar vacío (‘Sin licencia vigente’), lo que indica que está extinguida| Concursos |
+| Dominios | Sitios web donde opera la empresa ofreciendo el servicio para el que tiene licencia. Puede no tener ningún dominio o varios (0,n)| 'www.bluesblock.es'| 
 
 Se muestra una captura de pantalla con algunas empresas:
 
 Ilustración 13: operadoresDGOJ.csv
+
 El segundo dataset parcial sobre el que se implementó scraping fue la consulta de las distintas delegaciones o franquicias en España (físicas), registradas en las Cámaras de Comercio. Habría que tener en cuenta que habrá empresas internacionales que tengan licencias pero sin sede física.
 
 Para obtener las direcciones, hubo que realizar un scraping adicional al servidor, para conseguir las URLs de acceso al backend donde se almacenan los datos finales. Para ello, se ha tenido que generar una tabla parcial con las siguientes variables:
 
-
-VARIABLE
-CARACTERÍSTICA
-EJEMPLO
-Nombre
-Nombre de la empresa según aparece en la tabla operadoresDGOJ.csv
-CODERE ONLINE, SAU
-
-NombreDel
-Nombre de la franquicia/delegación que aparece en www.camaras.es/censo
-CODERE APUESTAS VALENCIA, S.A.
-Enlace
-Link a los datos finales, de donde extraer las direcciones
-http://mercurio.camaras.org/censo/cgi-bin/ficha.php?id=1k77...-
-Localidad
-Localidad recuperada de las listas de resultados
-PICANYA
-
+| VARIABLE | CARACTERÍSTICA  | EJEMPLO |
+| :---------- | :----------  | :---------- | 
+| Nombre | Nombre de la empresa según aparece en la tabla operadoresDGOJ.csv| CODERE ONLINE, SAU|
+| NombreDel | Nombre de la franquicia/delegación que aparece en www.camaras.es/censo| CODERE APUESTAS VALENCIA, S.A.|
+| Enlace | Link a los datos finales, de donde extraer las direcciones| `http://mercurio.camaras.org/censo/cgi-bin/ficha.php?id=1k77...-` |
+| Localidad | Localidad recuperada de las listas de resultados| PICANYA| 
 
 
 La tabla se genera a partir sucesivas consultas en el formulario del censo de empresas, y tras obtener distintos listados que se van fusionando. El cuello de botella en este servidor está en la restricción de tiempo entre consulta y consulta, para evitar ataques de denegación de servicio. De hecho, se produjeron bloqueos de la MAC en los intentos iniciales debido a la inexperiencia, por lo que hubo que programar retardos de 10 segundos entre consulta y consulta para cumplir con los requisitos del archivo robots.txt.
@@ -320,24 +299,14 @@ Se muestra captura con los resultados:
  Ilustración 15: ficheroURL.CSV
 Finalmente, con los datos anteriores se realiza una extracción de cada URL con la dirección final. El script añade el campo “dirección” a la tabla anterior y elimina el enlace, ya que no será relevante para el dataset final. Las variables se vuelven a mostrar en la siguiente tabla:
 
+| VARIABLE | CARACTERÍSTICA  | EJEMPLO |
+| :---------- | :----------  | :---------- | 
+| Nombre | Nombre de la empresa según aparece en la tabla operadoresDGOJ.csv| CODERE ONLINE, SAU|
+| NombreDel | Nombre de la franquicia/delegación que aparece en www.camaras.es/censo| CODERE APUESTAS VALENCIA, S.A.|
+| Enlace | Link a los datos finales, de donde extraer las direcciones| `http://mercurio.camaras.org/censo/cgi-bin/ficha.php?id=1k77...-` |
+| Localidad | Localidad recuperada de las listas de resultados| AV ALQUERIA MORET 00019 , 46210 PICANYA - VALENCIA| 
 
-VARIABLE
-CARACTERÍSTICA
-EJEMPLO
-Nombre
-Nombre de la empresa según aparece en la tabla operadoresDGOJ.csv
-CODERE ONLINE, SAU
 
-NombreDel
-Nombre de la franquicia/delegación que aparece en www.camaras.es/censo
-CODERE APUESTAS VALENCIA, S.A.  
-
-DirCompleta
-Se fusiona la dirección en una línea separando por comas la dirección, y el código y la localidad
-http://mercurio.camaras.org/censo/cgi-bin/ficha.php?id=1k77...-
-Localidad
-Localidad recuperada de las listas de resultados
-AV ALQUERIA MORET 00019 , 46210 PICANYA - VALENCIA
 
 
 
