@@ -15,7 +15,10 @@ Componentes del grupo:
 [4. Contexto. ¿Cuál es la materia del conjunto de datos?](#4contexto-cuál-es-la-materia-del-conjunto-de-datos)<br>
 [5. Contenido](#5contenido)<br>
 [5.1 ¿Qué campos incluye?](#51-qué-campos-incluye)<br>
-[5.1 ¿Qué campos incluye?](#https://github.com/jestebango/uoc/wiki/Respuestas-a-las-Preguntas#52-cuál-es-el-periodo-de-tiempo-de-lo-tiempo-de-los-datos-y-cómo-se-ha-recogido)<br>
+[5.2 ¿Cuál es el periodo de tiempo de los datos y cómo se han recogido?](#52-cuál-es-el-periodo-de-tiempo-de-los-datos-y-cómo-se-han-recogido)<br>
+[6. Agradecimientos](#6-agradecimientos)<br>
+[7. Inspiración. ¿Por qué es interesante este conjunto de datos? ¿Qué preguntas le gustaría responder a la comunidad?](#7-inspiración-por-qué-es-interesante-este-conjunto-de-datos-qué-preguntas-le-gustar%C3%ADa-responder-a-la-comunidad)<br>
+
 
 Documento de respuestas a las preguntas también disponible en pdf en [este link](https://github.com/jestebango/uoc/blob/master/Practica%201.%20Tipologia%20de%20datos.pdf)
 
