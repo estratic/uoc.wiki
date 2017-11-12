@@ -1,4 +1,4 @@
-Las variables son las siguientes:
+El dataset consta de 52 observaciones, conteniendo las variables son las siguientes:
 
 - Nombre
 - Licencias
