@@ -52,20 +52,6 @@ La manifestación de este crecimiento económico se puede comprobar si se consul
 | Diferencia | 11.595.860  (€)| 30.693.782,73 (€)| 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Con los datos económicos oficiales y las conclusiones del estudio se ven varios proyectos de análisis de datos que podrían llevarse a cabo una vez extraídos los datos relevantes en esta área:
 
 * Búsqueda de relaciones entre localizaciones de empresas (físicas) con actividades de juego e indicadores judiciales.
@@ -77,16 +63,12 @@ Una vez establecido el ámbito de actuación, hay que mencionar el principal obj
 
 El resultado de esta extracción web será un datasets de empresas que desarrollan la actividad del juego en España, con un identificador, dirección física asociada, dirección online en caso de disponer de ella y modalidad de juego que realiza. Se resume en la siguiente tabla:
 
-Atributo / Variable
-Descripción
-Identificador (nombre)
-Denominación de la empresa
-Ubicación
-Ubicación de la empresa y delegaciones
-URL
-Web (obligatorio en empresas de apuestas online)
-Modalidad
-Tipo de juego según clasificación sectorial
+| Atributo / Variable | Descripción  |
+| :---------- | :----------  |
+| Identificador (nombre) | Denominación de la empresa|
+| Ubicación | Ubicación de la empresa y delegaciones|
+| URL | Web (obligatorio en empresas de apuestas online)| 
+| Modalidad | Tipo de juego según clasificación sectorial| 
 
 # 3. Estrategia de diseño y aspectos éticos y legales
 
@@ -126,9 +108,6 @@ Para finalizar las comprobaciones habría que comprobar que las ubicaciones de a
  Ilustración 5: Ubicación accedida con el formulario /censo/...
  Ilustración 6: Archivo robots.txt
 
-
-
-
 ## 3.2 DGOJ
 
 Este sitio web almacena de forma estructurada el listado de operadores de juego que disponen de licencias. Este será el punto de partida para localizar las empresas.
@@ -147,7 +126,6 @@ L.G. Concursos → Cualquier Licencia Singular
 Como se devuelven tres conjuntos de resultados, y puede haber resultados que tengan licencias de dos o tres categorías, se eliminan duplicados y se unifican en una única tabla.
 
 El número de variables a recuperar es el nombre, dominio (si es un web operador) y las licencias singulares (modalidades de juego). Estas variables son fundamentales para la búsqueda de la información final en el resto de fuentes.
-
 
 ## 3.3 Cámaras
 
@@ -239,38 +217,25 @@ Recogemos los resultados en un conjunto de datos y, a partir del mismo, trabajam
 ## 3.5 Extracción de Wikipedia y Web
 
 En un primer momento se considera tener en cuenta la información de las provincias de España. En cuanto a población y Comunidad autónoma.
-
-Para ello planteamos realizar web Scraping sobre la página web 
-https://es.wikipedia.org/wiki/Anexo:Provincias_y_ciudades_aut%C3%B3nomas_de_Espa%C3%B1a
-
-Primeramente, comprobamos desde “Limitación de responsabilidad” la posibilidad de la utilización de los datos.
-
-Concretamente en la pestaña “Limitación de responsabilidad” aparece un link hacía “esquema de licenciamiento de Wikipedia”
-
-Al leer el contenido del texto nos aseguramos que la información puede ser utilizada para nuestro propósito.
-Comenzamos con el scraping para obtener directamente los datos página anteriormente indicada.
-
-Analizamos la web
-
-Esta nos proporciona la información que necesitamos para comenzar el scraping con R.
-En primer lugar, procedemos a instalar el paquete xml2 y las librerías xml2 y rvest. Seguidamente obtenemos una imagen interna de la web. Teniendo en cuenta que esta no es más una composición de nodos, procedemos a extraer los nodos de tipo “tables” y la convertimos en una tabla con la que podemos trabajar y obtener información.
-
-También, con R procedemos a realizar una selección de los datos que nos interesa y que acabamos de obtener.
-
-Se piensa en obtener datos económicos de las empresas que hemos extraído de DGOJ.
-
-Para ello nos dirigimos a la web http://ranking-empresas.eleconomista.es/sector-9200.html
-Teniendo en cuenta la información 
-
-No procedemos a utilizar esta información dentro del dataset.
-
+* Para ello planteamos realizar web Scraping sobre [esta página web](https://es.wikipedia.org/wiki/Anexo:Provincias_y_ciudades_aut%C3%B3nomas_de_Espa%C3%B1a)
+* Primeramente, comprobamos desde “Limitación de responsabilidad” la posibilidad de la utilización de los datos.
+* Concretamente en la pestaña “Limitación de responsabilidad” aparece un link hacía “esquema de licenciamiento de Wikipedia”
+* Al leer el contenido del texto nos aseguramos que la información puede ser utilizada para nuestro propósito.
+* Comenzamos con el scraping para obtener directamente los datos página anteriormente indicada.
+* Analizamos la web
+* Esta nos proporciona la información que necesitamos para comenzar el scraping con R.
+* En primer lugar, procedemos a instalar el paquete xml2 y las librerías xml2 y rvest. Seguidamente obtenemos una imagen interna de la web. Teniendo en cuenta que esta no es más una composición de nodos, procedemos a extraer los nodos de tipo “tables” y la convertimos en una tabla con la que podemos trabajar y obtener información.
+* También, con R procedemos a realizar una selección de los datos que nos interesa y que acabamos de obtener.
+* Se piensa en obtener datos económicos de las empresas que hemos extraído de DGOJ.
+* Para ello nos dirigimos a esta [web de ranking de empresas](http://ranking-empresas.eleconomista.es/sector-9200.html
+* Teniendo en cuenta la información) 
+* No procedemos a utilizar esta información dentro del dataset.
 
 # 4. Tecnologías de implementación
 
-	Para la implementación de las distintas extracciones se han usado las diferentes técnicas de extracción:
-
-Web scraping en Python y R mediante librería BeautifulSoup
-Consultas a la API de Twitter
+Para la implementación de las distintas extracciones se han usado las diferentes técnicas de extracción:
+* Web scraping en Python y R mediante librería BeautifulSoup
+* Consultas a la API de Twitter
 
 En el caso de la exploración de twitter se aprovecha la potencia de las funciones ya existentes en las librerías:
 
