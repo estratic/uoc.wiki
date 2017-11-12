@@ -1,1 +1,1 @@
-[Acceso al informe del proyecto](https://github.com/jestebango/uoc/blob/master/documentacion.pdf)
+Se ha realizado asimismo un documento donde se documenta el proyecto, incluyendo aspectos de especial interés sobre el desarrollo del mismo. Se puede acceder a él desde este [link de acceso al informe del proyecto](https://github.com/jestebango/uoc/blob/master/documentacion.pdf)
