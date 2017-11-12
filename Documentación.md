@@ -156,12 +156,10 @@ Aquí el uso de web scraping está justificado porque los datos son accesibles m
 
 La limitación se realiza en el número de resultados devueltos, y que corresponde a un máximo de 50 empresas por consulta. Sin este límite el problema tendría una resolución relativamente sencilla: realizar consultas globales por IAE y de cada una realizar consultas a cada enlace de resultados
 
-consulta IAE=9692 + consulta IAE=9693 + … + consulta IAE=9697 (se excluye 9691)
-
-
-
+	consulta IAE=9692 + consulta IAE=9693 + … + consulta IAE=9697 (se excluye 9691)
 
  Ilustración 9: Scraping primario de URLs, sobre las que realizar scraping secundario de los datos
+
 Para acceder a los datos finales, se realiza un scraping primario para recuperar URLs con los criterios de búsqueda, y scraping secundario (tantos como URLs de resultados) para acceder a los datos objeto de interés.
 
 Una búsqueda por localidades no sería adecuada para aquellas con muchas empresas (como las capitales de provincia), ya que también van a exceder del límite máximo de 50.
@@ -174,17 +172,11 @@ La limitación de la búsqueda estará en aquellos códigos postales que tengan 
 
 Finalmente, no se ha podido implementar de forma completa la estrategia del diagrama anterior por los siguientes motivos:
 
-	•	Bloqueo temporal en la primera ejecución del script que no tenía retardo entre peticiones.
-	•	Se aumenta el número de peticiones POST al formulario de forma considerable.
-	•	Incapacidad de saber cuáles son las localidades con más resultados (sólo muestra las 50 primeras ordenadas alfabéticamente).
+* Bloqueo temporal en la primera ejecución del script que no tenía retardo entre peticiones.
+* Se aumenta el número de peticiones POST al formulario de forma considerable.
+* Incapacidad de saber cuáles son las localidades con más resultados (sólo muestra las 50 primeras ordenadas alfabéticamente).
 
 De todas las causas, la tercera es la que ha llevado finalmente al descarte. No obstante, en un proyecto real en el que se necesiten todos los datos, se habría implementado.
-
-
-
-
-
-
 
 
 ## 3.4 Extracción de Twitter
@@ -196,8 +188,8 @@ En el caso de la búsqueda en Twitter, no se impone limitación de tiempo, aunqu
 
 Para la recogida de los datos hemos creado en primer lugar una API (Juego) a través del sitio para desarrolladores de twitter, como instrumento a utilizar en la exploración y extracción dentro de Twitter. Creamos en R un script que comunica con la API y que ejecuta la exploración y recogida de los resultados de la exploración en un conjunto de datos.  Utilizamos para ello las librerías de Twitter:
 
-		library(twitteR)
-		library(ROAuth)
+* library(twitteR)
+* library(ROAuth)
 
 Generamos las credenciales dadas por la API y conectamos con ella a través de la función setup_twitter_oauth.
 
@@ -224,7 +216,7 @@ Las variables o atributos extraidos han sido 17:
 	17.	profileImageUrl, sitio donde se encuentra la imagen del perfil del usuario
 
 Añadimos una variable más que vinculará los datos extraidos con el dataset principal del proyecto. Es la siguiente variable:
-	1.	UsuarioTwitter, variable-conexión propia que vincula al usuario con otras tablas de este proyecto, en función de su perfil en twitter. Coincide con la variable name dada por twitter.
+	18.	UsuarioTwitter, variable-conexión propia que vincula al usuario con otras tablas de este proyecto, en función de su perfil en twitter. Coincide con la variable name dada por twitter.
 
 Recogemos los resultados en un conjunto de datos y, a partir del mismo, trabajamos filtrando las variables y seleccionando seis de ellas que son las que a nuestro entender nos aportan más información para la respuesta a las preguntas y los propósitos buscados en este proyecto. Estas variables son:
 
@@ -236,43 +228,26 @@ Recogemos los resultados en un conjunto de datos y, a partir del mismo, trabajam
 	6.	UsuarioTwitter, variable-conexión propia que vincula al usuario con otras tablas de este proyecto, en función de su perfil en twitter
 
 
-
-
-
 ## 3.5 Extracción de Wikipedia y Web
 
 En un primer momento se considera tener en cuenta la información de las provincias de España. En cuanto a población y Comunidad autónoma.
-
-
 
 Para ello planteamos realizar web Scraping sobre la página web 
 https://es.wikipedia.org/wiki/Anexo:Provincias_y_ciudades_aut%C3%B3nomas_de_Espa%C3%B1a
 
 Primeramente, comprobamos desde “Limitación de responsabilidad” la posibilidad de la utilización de los datos.
 
-
 Concretamente en la pestaña “Limitación de responsabilidad” aparece un link hacía “esquema de licenciamiento de Wikipedia”
-
-
 
 Al leer el contenido del texto nos aseguramos que la información puede ser utilizada para nuestro propósito.
 Comenzamos con el scraping para obtener directamente los datos página anteriormente indicada.
 
-
 Analizamos la web
-
-
 
 Esta nos proporciona la información que necesitamos para comenzar el scraping con R.
 En primer lugar, procedemos a instalar el paquete xml2 y las librerías xml2 y rvest. Seguidamente obtenemos una imagen interna de la web. Teniendo en cuenta que esta no es más una composición de nodos, procedemos a extraer los nodos de tipo “tables” y la convertimos en una tabla con la que podemos trabajar y obtener información.
 
-El script utilizado en R es el siguiente:
-
-
-
 También, con R procedemos a realizar una selección de los datos que nos interesa y que acabamos de obtener.
-
-
 
 Se piensa en obtener datos económicos de las empresas que hemos extraído de DGOJ.
 
@@ -291,8 +266,8 @@ Consultas a la API de Twitter
 
 En el caso de la exploración de twitter se aprovecha la potencia de las funciones ya existentes en las librerías:
 
-		library(twitteR)
-		library(ROAuth)
+* library(twitteR)
+* library(ROAuth)
 
 También se consultaron otras fuentes, y se hizo uso de open data (fichero INE para ver la correspondencia de los códigos de municipio).
 
@@ -301,23 +276,23 @@ También se consultaron otras fuentes, y se hizo uso de open data (fichero INE p
 
 ## 5.1 Datasets parciales
 
-	De los resultados de los diferentes scraping realizados, se han unificado los datos en el esquema del apartado 3, que corresponde a las empresas operadoras de juego con cualquier licencia singular publicadas.
+De los resultados de los diferentes scraping realizados, se han unificado los datos en el esquema del apartado 3, que corresponde a las empresas operadoras de juego con cualquier licencia singular publicadas.
 
 No obstante, hay que mencionar algunos aspectos de los resultados obtenidos en el dataset:
 
-	•	Los datos se limitan a los datos publicados, con licencia de operador. No figuran por tanto empresas que no tengan la licencia hasta la fecha de realización de este trabajo.
+* Los datos se limitan a los datos publicados, con licencia de operador. No figuran por tanto empresas que no tengan la licencia hasta la fecha de realización de este trabajo.
 
-	•	Las direcciones de las sedes pueden estar incompletas, ya que los datos están limitados a los contenidos en el censo de las distintas cámaras. Este punto lo he comprobado en la ciudad donde resido (Guadalajara), ya que acaban de inaugurar sede de la empresa ‘CODERE’ que no figuran en la base de datos.
+* Las direcciones de las sedes pueden estar incompletas, ya que los datos están limitados a los contenidos en el censo de las distintas cámaras. Este punto lo he comprobado en la ciudad donde resido (Guadalajara), ya que acaban de inaugurar sede de la empresa ‘CODERE’ que no figuran en la base de datos.
 
-	•	Los datos pueden servir para distintos proyectos, con relaciones geográficas y que quieran buscar relaciones por modalidades de juego entre otros.
+* Los datos pueden servir para distintos proyectos, con relaciones geográficas y que quieran buscar relaciones por modalidades de juego entre otros.
 
-	•	Los datos resultantes pueden subdividirse en distintos datasets. Esto es importante porque al recuperar los datos de DGOJ también se muestran operadores online, muchos de los cuales no están ubicados físicamente en España (ni por tanto a nivel fiscal). Las alternativas que se presentaron fueron las siguientes:
+* Los datos resultantes pueden subdividirse en distintos datasets. Esto es importante porque al recuperar los datos de DGOJ también se muestran operadores online, muchos de los cuales no están ubicados físicamente en España (ni por tanto a nivel fiscal). Las alternativas que se presentaron fueron las siguientes:
 
-	1.	Descartar todos los operadores online: si se hubiera realizado, no figurarían empresas sin sede física pero que tienen sede social/fiscal.
+1. Descartar todos los operadores online: si se hubiera realizado, no figurarían empresas sin sede física pero que tienen sede social/fiscal.
 
-	1.	Descartar operadores online que no disponen de sede física: un ejemplo sería el caso de ‘888 Spain, PLC’ que tiene sede en Reino Unido pero tiene licencia de operador online con dominio en DGOJ (sin sedes registradas).
+2. Descartar operadores online que no disponen de sede física: un ejemplo sería el caso de ‘888 Spain, PLC’ que tiene sede en Reino Unido pero tiene licencia de operador online con dominio en DGOJ (sin sedes registradas).
 
-	1.	No descartar ningún operador con licencia singular (opción elegida). Se dejaría el dataset con el máximo de información, y dependiendo del uso posterior se filtrarían los datos en fases de preparación. Este es el motivo de que muchos de los campos no están completos (NULL/NA).
+3. No descartar ningún operador con licencia singular (opción elegida). Se dejaría el dataset con el máximo de información, y dependiendo del uso posterior se filtrarían los datos en fases de preparación. Este es el motivo de que muchos de los campos no están completos (NULL/NA).
 
 El primer dataset parcial de los ‘operadoresDGOJ.csv’ tiene las siguientes variables:
 
