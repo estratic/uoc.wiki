@@ -359,11 +359,9 @@ De todas estas variables, a los propósitos de este proyecto específico, hacemo
 * friendsCount, recoge el número de usuarios a los que sigue este usuario
 * created, indica en que fecha fue creado el usuario
 * listedcount, indica el número de listas públicas de otros usuarios que han incluido a este usuario como parte de ella
-* UsuarioTwitter, variable-conexión propia que vincula al usuario con otras tablas de este proyecto, en función de su perfil en twitter
-```
+* UsuarioTwitter, variable-conexión propia que vincula al usuario con otras tablas de este proyecto, en función de su perfil en twitter.
 
 # 10.	Dataset: Dataset en formato CSV
-Puede accederse al dataset en formato CSV en el siguiente link: https://github.com/jestebango/uoc/blob/master/data/operadoresDGOJTwitter.csv
-
+Puede accederse al dataset en formato CSV en el siguiente link: [operadoresDGOJTwitter.csv](https://github.com/jestebango/uoc/blob/master/data/operadoresDGOJTwitter.csv)
 
 <a name="footnote1">1</a>: Nota: en este documento se recogen las respuestas a todas las preguntas y puntos de la práctica. Sin embargo, en puntos como el último (10), es necesario adjuntar físicamente ficheros. Asimismo, para apreciar otros detalles, como el código o la imagen adjunta, es necesario hacer una ampliación sobre el fichero original. Es necesario, asimismo, tener en cuenta las incidencias y problemáticas con las que el equipo se ha encontrado a lo largo del desarrollo de la práctica. Por ello, para el acceso a toda la documentación, nos remitimos en su defecto a los diferentes componentes (archivos, imágenes, código, etc.) incorporados en el sitio del equipo en Github del que se proporciona [este link](https://github.com/jestebango/uoc).
