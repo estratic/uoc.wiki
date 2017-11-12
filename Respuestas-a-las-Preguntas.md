@@ -88,7 +88,7 @@ Los campos que se incluye en el dataset son:
 - Statusses Count. Actividad del usuario, incluyendo retweets
 - Followers Count. Seguidores del usuario
 
-### 5.2 ¿Cuál es el periodo de tiempo de los datos y cómo se ha recogido?
+### 5.2 ¿Cuál es el periodo de tiempo de los datos y cómo se han recogido?
 
 Las variables Nombre, Licencias y Dominios sale directamente de la Dirección General de Ordenación del Juego (DGOJ). Esta institución es un órgano de la Secretaria de Estado de Hacienda que regula, licencia, vigila, controla e incluso puede llegar a multar todo lo relacionado con el juego de azar, independientemente de la plataforma en la cual se desarrolle. La temporalidad para estos datos corresponde al cierre del año (2016). 
 
