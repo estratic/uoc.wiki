@@ -7,9 +7,10 @@ Componentes del grupo:
 	José Luis Esteban González
 			
 Índice<br>
-[1. Título del dataset](#-1.-título-del-dataset)<br>
-[2. Subtítulo y descripción](#-2.-Subtítulo-y-descripción)<br>
-   [2.1 Subtítulo del dataset](###header1)<br>
+[1. Título del dataset](#1-t%C3%ADtulo-del-dataset)<br>
+[2. Subtítulo y descripción](#2-subt%C3%ADtulo-y-descripción)<br>
+[2.1 Subtítulo del dataset](#21-subt%C3%ADtulo-del-dataset)<br>
+[2.2 Descripción ágil del conjunto de datos por el subtítulo](#22-descripción-ágil-del-conjunto-de-datos-por-el-subt%C3%ADtulo)<br>
 
 Documento de respuestas a las preguntas también disponible en pdf en [este link](https://github.com/jestebango/uoc/blob/master/Practica%201.%20Tipologia%20de%20datos.pdf)
 
