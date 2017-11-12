@@ -4,4 +4,4 @@ Algunos aspectos a reseñar sobre el desarrollo del proyecto son:
 
 - Se realizaron múltiples extracciones, y algunas no se han incluido finalmente en el dataset de estudio. Esto se debe fundamentalmente a los problemas para coordinar el trabajo entre tres personas, uno de los cuales reside en otra zona horaria.
 
-- Los datos extraídos que no se han incluido podrían servir para otros análisis y se han incluido en la carpeta de datos con ese fin.
+- Los datos extraídos que no se han incluido podrían servir para otros análisis y se han incluido en la [carpeta de datos](https://github.com/jestebango/uoc/tree/master/src) con ese fin.
