@@ -8,6 +8,6 @@
 [Estructura final del dataset](https://github.com/jestebango/uoc/wiki/Estructura-final-del-dataset)<br>
 [Licencia del dataset](https://github.com/jestebango/uoc/wiki/Licencia-del-Dataset)<br>
 [Observaciones](https://github.com/jestebango/uoc/wiki/Observaciones)<br>
-
+[Documentación](https://github.com/jestebango/uoc/wiki/Documentación)<br>
 
 
