@@ -11,6 +11,10 @@ Componentes del grupo:
 [2. Subtítulo y descripción](#2-subt%C3%ADtulo-y-descripción)<br>
 [2.1 Subtítulo del dataset](#21-subt%C3%ADtulo-del-dataset)<br>
 [2.2 Descripción ágil del conjunto de datos por el subtítulo](#22-descripción-ágil-del-conjunto-de-datos-por-el-subt%C3%ADtulo)<br>
+[3. Imagen que identifica al dataset visualmente](#3imagen-que-identifica-dataset-visualmente)<br>
+[4. Contexto. ¿Cuál es la materia del conjunto de datos?](#4contexto-cuál-es-la-materia-del-conjunto-de-datos)<br>
+[5. Contenido](#5contenido)<br>
+[5.1 ¿Qué campos incluye?](#51-qué-campos-incluye)<br>
 
 Documento de respuestas a las preguntas también disponible en pdf en [este link](https://github.com/jestebango/uoc/blob/master/Practica%201.%20Tipologia%20de%20datos.pdf)
 
@@ -50,7 +54,7 @@ El aumento del negocio online se centra principalmente en la rapidez con que un 
 
 Pero, asimismo, no se debe perder de vista el potencial mercado que se abre a las empresas de juego a través de los nuevos canales electrónicos, y el alcance a un mayor grupo de personas a través de las redes sociales. La Sociedad de la Información trae consigo un abanico de posibilidades para las empresas de juego que, desde el márketing, hasta nuevos modelos de negocio, tiene un potencial impacto en un mayor número de personas.
 
-## 3.	Imagen que identifica dataset visualmente. 
+## 3.	Imagen que identifica al dataset visualmente 
 
 ![Imagen que identifica este dataset](https://github.com/jestebango/uoc/blob/master/img/ImagenFinalJuego.png)
 
