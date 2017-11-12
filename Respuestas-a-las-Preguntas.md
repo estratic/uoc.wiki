@@ -97,7 +97,7 @@ Respecto del scraping de la web, el propietario original de los datos es la Dire
 
 Hay investigaciones realizadas anteriormente que dependen de la Federación Española de jugadores de Azar Rehabilitados Fejar.org/ludopatía/ que sumamos a nuestro agradecimiento.
 
-# 7.	Inspiración. ¿Por qué es interesante este conjunto de datos? ¿Qué preguntas le gustaría responder a la comunidad?
+# 7.	Inspiración. ¿Por qué es interesante este conjunto de datos? ¿Qué preguntas le gustaría responder a la comunidad?
 
 Este conjunto de dato es interesante ya que debido a la inclusión del negocio de azar de forma digital, se producen unos incrementos considerables en el número de ludópatas, debido principalmente a la facilidad de acceso a este tipo de juego y a la obtención inmediata del premio, aunque la cuantía es aún muy inferior a la de otros juegos de azar desde otras plataformas tradicionales. Recordemos que, para el jugador con trastornos ludópatas, el premio no tiene tanta importancia como el propio hecho de jugar. 
 
