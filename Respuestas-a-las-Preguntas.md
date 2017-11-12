@@ -15,6 +15,7 @@ Componentes del grupo:
 [4. Contexto. ¿Cuál es la materia del conjunto de datos?](#4contexto-cuál-es-la-materia-del-conjunto-de-datos)<br>
 [5. Contenido](#5contenido)<br>
 [5.1 ¿Qué campos incluye?](#51-qué-campos-incluye)<br>
+[5.1 ¿Qué campos incluye?](#https://github.com/jestebango/uoc/wiki/Respuestas-a-las-Preguntas#52-cuál-es-el-periodo-de-tiempo-de-lo-tiempo-de-los-datos-y-cómo-se-ha-recogido)<br>
 
 Documento de respuestas a las preguntas también disponible en pdf en [este link](https://github.com/jestebango/uoc/blob/master/Practica%201.%20Tipologia%20de%20datos.pdf)
 
@@ -87,7 +88,7 @@ Los campos que se incluye en el dataset son:
 - Statusses Count. Actividad del usuario, incluyendo retweets
 - Followers Count. Seguidores del usuario
 
-### 5.2 ¿Cuál es el periodo de tiempo de lo tiempo de los datos y cómo se ha recogido?
+### 5.2 ¿Cuál es el periodo de tiempo de los datos y cómo se ha recogido?
 
 Las variables Nombre, Licencias y Dominios sale directamente de la Dirección General de Ordenación del Juego (DGOJ). Esta institución es un órgano de la Secretaria de Estado de Hacienda que regula, licencia, vigila, controla e incluso puede llegar a multar todo lo relacionado con el juego de azar, independientemente de la plataforma en la cual se desarrolle. La temporalidad para estos datos corresponde al cierre del año (2016). 
 
