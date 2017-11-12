@@ -316,8 +316,8 @@ df.to_csv('F:\\operadoresDGOJ.csv',index=False, encoding='utf-8')
 ```
 En el caso de la exploración de Twitter se aprovecha la potencia de las funciones ya existentes en las librerías.:
 
-•	library(twitteR)
-•	library(ROAuth)
+* library(twitteR)
+* library(ROAuth)
 
 Las variables o atributos extraidos con twitter han sido 17:
 
