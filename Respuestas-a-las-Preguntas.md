@@ -3,7 +3,7 @@
 Componentes del grupo:
 
 	María Sonia Rodríguez Cepedano
-	Carlos E. Jiménez
+	Carlos E. Jiménez Gómez
 	José Luis Esteban González
 			
 Índice<br>
