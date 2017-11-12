@@ -7,10 +7,7 @@
 [Diseño del dataset](https://github.com/jestebango/uoc/wiki/Diseño-del-dataset)<br>
 [Estructura final del dataset](https://github.com/jestebango/uoc/wiki/Estructura-final-del-dataset)<br>
 [Licencia del dataset](https://github.com/jestebango/uoc/wiki/Licencia-del-Dataset)<br>
-[Documentación](https://github.com/jestebango/uoc/wiki/Documentación)<br>
 [Observaciones](https://github.com/jestebango/uoc/wiki/Observaciones)<br>
- - text: "Home"
-      href: index.html
 
 
 
