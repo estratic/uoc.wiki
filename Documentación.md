@@ -1,4 +1,4 @@
-Se ha realizado asimismo un documento donde documentamos de forma sistematizada y ordenada todo el proyecto, incluyendo aspectos de especial interés sobre el desarrollo del mismo. Se puede acceder al documento en pdf desde este [link de acceso al informe del proyecto](https://github.com/jestebango/uoc/blob/master/documentacion.pdf). En esta página, se recoge dicho documento.
+Se ha realizado asimismo un documento donde documentamos de forma sistematizada y ordenada todo el proyecto, incluyendo aspectos de especial interés sobre el desarrollo del mismo. Se puede acceder al documento completo en pdf -incluyendo las imágenes- desde este [link de acceso al informe del proyecto](https://github.com/jestebango/uoc/blob/master/documentacion.pdf). En esta página, se recoge el texto de dicho documento.
 
 # 1. Contexto: diseño y estructura del proyecto
 
@@ -9,17 +9,13 @@ En una primera fase se realizaron varias propuestas con el fin de partir de un p
 En general, existían dos puntos de partida o formas de dividir las tareas para que cada integrante implementara la técnica de web scraping de forma individual:
 
 1. Establecer un tema común y que cada uno se ocupara de distintas fuentes (división según fuentes de los datos).
-2.	Establecer varios temas y una posible aplicación en la que se pudieran relacionar (división por temáticas con una relación).
+2. Establecer varios temas y una posible aplicación en la que se pudieran relacionar (división por temáticas con una relación).
 
 Se optó por la segunda opción, con lo que cada integrante del proyecto se ha responsabilizado de seleccionar las fuentes y extraer los datos del tema asignado. La división de tareas, quedó establecida en la primera reunión establecida por Skype:
 
 También se fijó una fase para exponer resultados, así como de posibles datasets para unificarlos. Las distintas fechas de reunión se han dejado registradas en el repositorio, y el calendario de planificación se muestra en los siguientes apartados. El calendario fijado que se acordó se muestra a continuación:
 
- Ilustración 1: Tareas y diagrama Gantt
-
-
-
-
+ Ilustración 1: Tareas y diagrama Gantt (ver documento pdf)
 
 # 2. Definición de objetivos y ámbito
 
@@ -82,7 +78,7 @@ Una vez fijado el tipo de datos a extraer, se han seleccionado las fuentes públ
 
 El proceso completo puede resumirse en el siguiente diagrama:
 
- Ilustración 2: Diagrama del proceso
+ Ilustración 2: Diagrama del proceso (ver documento pdf)
 
 
 ## 3.1 Cuestiones éticas y legales (fuentes de datos)
@@ -99,14 +95,14 @@ Del mismo modo se actúa en el sitio web de Cámaras, donde se va a recuperar in
 
 Para consultar las restricciones existe el apartado “Legal y privacidad”. En este caso las condiciones de acceso son más restrictivas que en el caso anterior, se muestra un fragmento resaltando las posibles limitaciones a realizar con web scraping.
 
- Ilustración 4: Condiciones de uso del sitio camaras.es
+ Ilustración 4: Condiciones de uso del sitio camaras.es  (ver documento pdf)
 
 El apartado f) no se vulnera ya que los datos de empresas en censos públicos están legalmente permitidos y no hay que pedir autorización. El apartado g) tampoco aplica ya que el fin de los datos recopilados es para un fin didáctico, y en ningún caso se va a comerciar con los datos.
 
 Para finalizar las comprobaciones habría que comprobar que las ubicaciones de acceso a los datos no están limitadas mediante un fichero robots.txt en cada dominio. Para ello, se ha hecho uso de la aplicación online [4]. El sitio web DGOJ no dispone de restricciones (no recupera robots.txt), y para el sitio Camaras.es se comprueba que la ubicación de la aplicación PHP (formulario web) no está restringida; en la siguiente captura de imagen se puede comprobar.
 
- Ilustración 5: Ubicación accedida con el formulario /censo/...
- Ilustración 6: Archivo robots.txt
+ Ilustración 5: Ubicación accedida con el formulario /censo/...  (ver documento pdf)
+ Ilustración 6: Archivo robots.txt  (ver documento pdf)
 
 ## 3.2 DGOJ
 
@@ -116,7 +112,7 @@ Según se especifica en [3], cada juego requiere de una licencia singular (previ
 
 El formulario de consulta es accesible mediante la opción del menú “Listado de URLs de operadores con licencia”. Se excluyen las rifas, juego ocasional, juegos reservados de loterías y entidades de certificación que figuran en otros apartados.
 
- Ilustración 7: Criterios de las consultas
+ Ilustración 7: Criterios de las consultas (ver documento pdf)
 En este formulario son necesarias tres consultas diferentes, no un única consulta que se interpretaría como un AND (con licencias siingulares en las tres categorías):
 
 L.G. Otros Juegos → Cualquier Licencia Singular
@@ -131,7 +127,7 @@ El número de variables a recuperar es el nombre, dominio (si es un web operador
 
 La consulta a la base de datos del censo de empresas se realiza con el formulario mostrado en la siguiente captura de pantalla. Los datos sobre los que se realiza cada consulta son las empresas registradas en las diferentes localidades con su dirección física y código de actividad económica.
 
- Ilustración 8: Formulario de consulta
+ Ilustración 8: Formulario de consulta (ver documento pdf)
 
 Aquí el uso de web scraping está justificado porque los datos son accesibles mediante un sistema de consultas con los parámetros:
 * Nombre
@@ -144,17 +140,17 @@ La limitación se realiza en el número de resultados devueltos, y que correspon
 
 	consulta IAE=9692 + consulta IAE=9693 + … + consulta IAE=9697 (se excluye 9691)
 
- Ilustración 9: Scraping primario de URLs, sobre las que realizar scraping secundario de los datos
+ Ilustración 9: Scraping primario de URLs, sobre las que realizar scraping secundario de los datos (ver documento pdf)
 
 Para acceder a los datos finales, se realiza un scraping primario para recuperar URLs con los criterios de búsqueda, y scraping secundario (tantos como URLs de resultados) para acceder a los datos objeto de interés.
 
 Una búsqueda por localidades no sería adecuada para aquellas con muchas empresas (como las capitales de provincia), ya que también van a exceder del límite máximo de 50.
 
 También hay que tener en cuenta que una empresa con varias sedes se va a devolver en forma de diferentes registros con el mismo nombre, como se muestra en la siguiente captura (IAE=9692).
- Ilustración 10: Empresas con distintas delegaciones/sedes
+ Ilustración 10: Empresas con distintas delegaciones/sedes (ver documento pdf)
 La limitación de la búsqueda estará en aquellos códigos postales que tengan más de 50 entradas (delegaciones/sedes). La estrategia de consultas implementada mediante el formulario de la Cámara se puede comprender en el siguiente diagrama:
 
- Ilustración 11: Estrategia de consultas para obtener la máxima cobertura
+ Ilustración 11: Estrategia de consultas para obtener la máxima cobertura (ver documento pdf)
 
 Finalmente, no se ha podido implementar de forma completa la estrategia del diagrama anterior por los siguientes motivos:
 
@@ -169,7 +165,7 @@ De todas las causas, la tercera es la que ha llevado finalmente al descarte. No 
 
 El ámbito de este apartado serían los operadores de juego con licencia registrados en DGOJ que disponen de algún dominio. Antes de proceder al uso de la API se ha realizado una búsqueda manual de usuarios Twitter.
 
- Ilustración 12: Idea de ampliación mediante scraping a webs individuales
+ Ilustración 12: Idea de ampliación mediante scraping a webs individuales (ver documento pdf)
 En el caso de la búsqueda en Twitter, no se impone limitación de tiempo, aunque se recoge la fecha de inicio o creación del usuario, ya que lo que nos interesa es el volumen acumulado de dicha actividad a fecha de hoy.
 
 Para la recogida de los datos hemos creado en primer lugar una API (Juego) a través del sitio para desarrolladores de twitter, como instrumento a utilizar en la exploración y extracción dentro de Twitter. Creamos en R un script que comunica con la API y que ejecuta la exploración y recogida de los resultados de la exploración en un conjunto de datos.  Utilizamos para ello las librerías de Twitter:
@@ -277,7 +273,7 @@ El primer dataset parcial de los ‘operadoresDGOJ.csv’ tiene las siguientes v
 
 Se muestra una captura de pantalla con algunas empresas:
 
-Ilustración 13: operadoresDGOJ.csv
+Ilustración 13: operadoresDGOJ.csv (ver documento pdf)
 
 El segundo dataset parcial sobre el que se implementó scraping fue la consulta de las distintas delegaciones o franquicias en España (físicas), registradas en las Cámaras de Comercio. Habría que tener en cuenta que habrá empresas internacionales que tengan licencias pero sin sede física.
 
@@ -293,10 +289,10 @@ Para obtener las direcciones, hubo que realizar un scraping adicional al servido
 
 La tabla se genera a partir sucesivas consultas en el formulario del censo de empresas, y tras obtener distintos listados que se van fusionando. El cuello de botella en este servidor está en la restricción de tiempo entre consulta y consulta, para evitar ataques de denegación de servicio. De hecho, se produjeron bloqueos de la MAC en los intentos iniciales debido a la inexperiencia, por lo que hubo que programar retardos de 10 segundos entre consulta y consulta para cumplir con los requisitos del archivo robots.txt.
 
- Ilustración 14: Bloqueo temporal de usuario en el servidor y alternativa tras desbloqueo días después
+ Ilustración 14: Bloqueo temporal de usuario en el servidor y alternativa tras desbloqueo días después (ver documento pdf)
 Se muestra captura con los resultados:
 
- Ilustración 15: ficheroURL.CSV
+ Ilustración 15: ficheroURL.CSV (ver documento pdf)
 Finalmente, con los datos anteriores se realiza una extracción de cada URL con la dirección final. El script añade el campo “dirección” a la tabla anterior y elimina el enlace, ya que no será relevante para el dataset final. Las variables se vuelven a mostrar en la siguiente tabla:
 
 | VARIABLE | CARACTERÍSTICA  | EJEMPLO |
@@ -308,7 +304,7 @@ Finalmente, con los datos anteriores se realiza una extracción de cada URL con 
 
 En la siguiente captura se puede comprender mejor la estrategia de extracción usada:
 
- Ilustración 16: Dos niveles de extracción en el mismo servidor
+ Ilustración 16: Dos niveles de extracción en el mismo servidor (ver documento pdf)
 Otro aspecto a tener en cuenta es que debido a incidencias con el sraping se simplificó en gran medida la extracción de sedes, y al final no se pudo implementar completamente el esquema planteado en el diseño, por tanto, faltarían delegaciones.
 
 La idea inicial es que debido a la restricción del máximo de 50 resultados en los listados, se iban a fragmentar las consultas en el caso de búsquedas con más de 50 delegaciones. Sería el caso de Madrid por ejemplo, con empresas conocidas como Codere.
@@ -323,13 +319,13 @@ La estrategia de extracción final ha sido el lanzamiento del script por duplica
 
 Los datos obtenidos con las direcciones al final no se han integrado totalmente en el dataset final, y servirían para estudios relacionados (para relacionar datos geográficos). Se han dejado bien relacionados mediante el campo Nombre.
 
- Ilustración 17: Input implementado para discriminar por código IAE
+ Ilustración 17: Input implementado para discriminar por código IAE (ver documento pdf)
 
 Otro aspecto a destacar del script sería la posibilidad de realizar consultas con un código de municipio. Aunque no se implementó en el bucle principal, sí se ha dejado preparado mediante descarga de dataset oficial del INE con la carga de los códigos de municipio y el municipio en sí.
 
 Sobre esta dataset oficial sólo se han realizado consultas y se ha eliminado el último digito de control del código para obtener correspondencias directas.
 
- Ilustración 18: ficheroSedes.CSV
+ Ilustración 18: ficheroSedes.CSV (ver documento pdf)
 
 Otra técnica que se ha usado es la extracción de datos de redes sociales mediante API, en concreto datos de Twitter. Pero antes de realizar esta extracción, se ha realizado una revisión manual de las empresas para obtener los distintos usuarios de Twitter.
 
@@ -368,7 +364,7 @@ Sobre la lista anterior se realizó la selección de variables final, con las va
 
 A continuación se muestra una captura con algunas de las entradas:
 
- Ilustración 19: usodetwitter_filtrado.CSV
+ Ilustración 19: usodetwitter_filtrado.CSV (ver documento pdf)
 
 
 Además, de la información de redes sociales se realizaron distintas extracciones para posibles relaciones en futuros análisis del dataset, aunque no se incluyeron en el dataset final. Se adjuntan también en el anexo y son scripts en R que extraen datos sociales de las empresas (se quería relacionar ubicaciones con censo poblacional de las distintas provincias, así como resultados obtenidos en un periodo concreto).
@@ -392,7 +388,7 @@ La tabla de variables es la siguiente:
 | ListedCount | Listas públicas del que el usuario es parte  | 69 |
 También se muestra una captura con el dataset unificado:
 
- Ilustración 20: operadoresDGOJTwitter.CSV
+ Ilustración 20: operadoresDGOJTwitter.CSV (ver documento pdf)
 
 ## 5.3 Entregables (disponibles en Github)
 
