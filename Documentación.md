@@ -1,4 +1,4 @@
-Se ha realizado asimismo un documento donde documentamos de forma sistematizada y ordenada todo el proyecto, incluyendo aspectos de especial interés sobre el desarrollo del mismo. Se puede acceder al documento completo en pdf -incluyendo las imágenes- desde este [link de acceso al informe del proyecto](https://github.com/jestebango/uoc/blob/master/documentacion.pdf). En esta página, se recoge el texto de dicho documento.
+Se ha realizado asimismo un documento donde documentamos de forma sistematizada y ordenada todo el proyecto, incluyendo aspectos de especial interés sobre el desarrollo del mismo. Se puede acceder al documento completo en pdf -incluyendo las imágenes- desde este [link de acceso al informe del proyecto](https://github.com/jestebango/uoc/blob/master/documentacion.pdf). En esta página, se recoge el texto de dicho documento para una lectura más ágil.
 
 # 1. Contexto: diseño y estructura del proyecto
 
